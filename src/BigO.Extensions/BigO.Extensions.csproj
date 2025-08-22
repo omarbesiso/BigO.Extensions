@@ -8,7 +8,7 @@
 		<GeneratePackageOnBuild>True</GeneratePackageOnBuild>
 		<Title>BigO Extensions</Title>
 		<Product>BigO Library</Product>
-		<Description>BigO.Types contains custom userfule C# extensions and utilities.</Description>
+		<Description>BigO.Types contains custom useful C# extensions and utilities.</Description>
 		<Copyright>Copyright © Omar Besiso 2025</Copyright>
 		<PackageProjectUrl>https://github.com/omarbesiso/BigO.Extensions</PackageProjectUrl>
 		<PackageIcon>bigo.png</PackageIcon>
